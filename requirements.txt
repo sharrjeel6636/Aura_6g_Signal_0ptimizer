@@ -1,0 +1,4 @@
+numpy==2.4.6
+gymnasium==1.3.0
+matplotlib==3.11.1
+pytest==9.1.1
